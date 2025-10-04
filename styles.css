@@ -1,0 +1,96 @@
+/* Styling my stopwatch to look cool */
+body {
+    background-color: #f0f0f0; /* light gray design */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* full screen height */
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.stopwatch-box {
+    background-color: rgb(77, 3, 3);
+    padding: 15px;
+    border-radius: 50px; /* rounded corners */
+    box-shadow: 2px 2px 5px gray; /* tried to add shadow */
+    width: 350px; /* width */
+}
+
+#timer-display {
+    font-size: 36px; /* big font for clock */
+    background-color: #d3d3d3; /* silver-ish for digital look */
+    padding: 10px;
+    text-align:center;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* space between buttons */
+    
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.8; /* hover effect  */
+}
+
+#start-btn {
+    background-color: limegreen; 
+    color: rgb(18, 2, 2);
+}
+
+#stop-btn {
+    background-color: red;
+    color: white;
+}
+
+#reset-btn {
+    background-color: orange;
+    color: black;
+}
+#lap-btn {
+    background-color: blue; /* chose blue for lap */
+    color: white;
+}
+
+#lap-btn:disabled {
+    background-color: gray; 
+    cursor: not-allowed;
+}
+#laps {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: rgb(24, 23, 23);
+    background-color: rgb(181, 172, 192);
+    
+
+}
+
+.lap-item {
+    padding: 5px; /* space out lap times */
+}
+/* try to make it work on phone */
+@media (max-width: 500px) {
+    .stopwatch-box {
+        width: 80%;
+    }
+    #timer-display {
+        font-size: 28px;
+    }
+    button {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+}
